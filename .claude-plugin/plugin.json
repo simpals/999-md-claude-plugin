@@ -1,0 +1,18 @@
+{
+  "name": "999-md",
+  "displayName": "999.md",
+  "version": "0.1.0",
+  "description": "Manage your own 999.md listings from Claude: search 999.md, create listing drafts with photos, publish drafts, activate promotion services and view listing statistics, including views and promotion spend. Connect your 999.md account to work with your listings. Publishing and promotions can be paid from your 999.md wallet, and Claude asks for your confirmation first.",
+  "author": {
+    "name": "Simpals",
+    "url": "https://999.md/"
+  },
+  "homepage": "https://999.md/",
+  "repository": "https://github.com/simpals/999-md-claude-plugin",
+  "license": "MIT",
+  "keywords": ["999.md", "classifieds", "listings", "marketplace", "moldova"],
+  "icon": "./assets/999-md-logo.png",
+  "supportUrl": "https://999.md/ro/support",
+  "privacyPolicyUrl": "https://999.md/ru/info/privacy-policy",
+  "termsOfServiceUrl": "https://999.md/ru/info/rules"
+}

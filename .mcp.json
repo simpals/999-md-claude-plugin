@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "999-md": {
+      "type": "http",
+      "url": "https://999.md/mcp"
+    }
+  }
+}
