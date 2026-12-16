@@ -11,7 +11,8 @@
   "repository": "https://github.com/simpals/999-md-claude-plugin",
   "license": "MIT",
   "keywords": ["999.md", "classifieds", "listings", "marketplace", "moldova"],
-  "icon": "./assets/999-md-logo.png",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://999.md/mcp/docs",
   "supportUrl": "https://999.md/ro/support",
   "privacyPolicyUrl": "https://999.md/ru/info/privacy-policy",
   "termsOfServiceUrl": "https://999.md/ru/info/rules"

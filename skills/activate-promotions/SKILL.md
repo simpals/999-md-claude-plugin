@@ -12,7 +12,7 @@ connect-account skill. Answer in the language of the user.
    `get_promotion_settings` and check the listing state, the active services, the available products and their prices.
 2. Offer the available options on request. Promotions are paid from the user's 999.md wallet: before activating, agree
    with the user on the exact service, its duration or schedule, its price and any repeated charges. For the booster
-   show the price per click, the daily limit and the duration. To convert bani to MDL divide by 100; pass amounts to the
+   show the price per click, the daily limit and the duration. To convert bani to MDL divide by 100; give amounts to the
    tool in the units of its schema.
 3. Only after the user's confirmation call `activate_promotions` with the `ad_id` and the settings of the agreed
    services only. Check the result and report what was activated and which amounts were confirmed. If the result is
