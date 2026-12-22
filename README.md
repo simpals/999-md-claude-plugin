@@ -15,17 +15,15 @@ With this plugin Claude can:
 
 The plugin holds no code that runs on your computer. It has:
 
-- `.mcp.json` — connects Claude to the 999.md MCP server at `https://999.md/mcp` over HTTPS;
-- `skills/` — instructions that tell Claude how to use the 999.md tools step by step.
+- a connection to the 999.md MCP server at https://999.md/mcp over HTTPS;
+- skills: instructions that tell Claude how to use the 999.md tools step by step.
 
-Every request goes only to `https://999.md/mcp`, operated by Simpals. The plugin sends no data anywhere else.
+Every request goes only to this server, operated by Simpals. The plugin sends no data anywhere else.
 
 ## Connecting your account
 
-Search works without an account. For your own listings, connect your 999.md account through OAuth:
-
-- Claude on the web, desktop or mobile: Settings → Connectors → 999.md → Connect;
-- Claude Code: run `/mcp`, choose `999-md`, then Authenticate.
+Search works without an account. For your own listings, connect your 999.md account: choose 999.md in the list of
+connectors in Claude and sign in on the 999.md page that opens.
 
 You enter your login and password only on the 999.md sign-in page; Claude never sees them. Accounts with two-factor
 authentication cannot sign in yet.

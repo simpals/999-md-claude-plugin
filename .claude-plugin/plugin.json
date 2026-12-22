@@ -1,7 +1,7 @@
 {
   "name": "999-md",
   "displayName": "999.md",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Manage your own 999.md listings from Claude: search 999.md, create listing drafts with photos, publish drafts, activate promotion services and view listing statistics, including views and promotion spend. Connect your 999.md account to work with your listings. Publishing and promotions can be paid from your 999.md wallet, and Claude asks for your confirmation first.",
   "author": {
     "name": "Simpals",

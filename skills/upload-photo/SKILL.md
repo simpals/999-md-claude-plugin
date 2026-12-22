@@ -10,8 +10,8 @@ connect-account skill. Answer in the language of the user.
 
 1. Upload each photo the user chose:
    - A public image URL: call `upload_photo` with that `url`.
-   - A local image file in Claude Code: encode the file as base64 and call `upload_photo_base64` with `data` and
-     `filename`.
+   - A local image file in Claude Code: call `upload_photo_base64` with the content of the file in `data` and its name
+     in `filename`.
    - An image attached to a chat in the Claude app: Claude cannot pass its bytes to the server yet. Ask the user for a
      public link to the image, or to add the photo on the listing's edit page at 999.md (`edit_url`).
    NEVER use `upload_photo_file`: it works only in ChatGPT.
