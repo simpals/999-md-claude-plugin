@@ -35,8 +35,9 @@ your confirmation before every paid action. The plugin cannot top up your wallet
 
 ## Photos
 
-Claude uploads a photo from a public image link, or, in Claude Code, from a local image file. A photo attached to a
-chat in the Claude app cannot be passed to 999.md yet: give a public link or add the photo on the listing's edit page.
+Claude uploads a photo attached to a chat in the Claude app, a photo from a public image link, or, in Claude Code, a
+local image file. JPEG, PNG, GIF and WebP photos up to 20 MiB are accepted. If file uploads to
+connectors are not available in your account, give a public link or add the photo on the listing's edit page.
 
 ## Privacy and support
 
